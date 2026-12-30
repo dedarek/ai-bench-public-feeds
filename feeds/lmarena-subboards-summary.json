@@ -1,0 +1,204 @@
+{
+  "updated_at": "2026-12-30T03:34:05.577Z",
+  "boards": {
+    "vision": {
+      "ok": true,
+      "status": 200,
+      "publish_date": "2026-12-28",
+      "count": 20,
+      "top": [
+        {
+          "model_name": "GPT-6.3 Astra (Max)",
+          "organization": "openai",
+          "license": "Proprietary",
+          "rating": 1377.14,
+          "rank": 1,
+          "vote_count": 1118,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Fable 5 (High)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1325.38,
+          "rank": 2,
+          "vote_count": 15279,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Fable 5.1 (Max)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1322.19,
+          "rank": 3,
+          "vote_count": 9375,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 5.5 (High)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1320.84,
+          "rank": 4,
+          "vote_count": 8556,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Muse Wonder (Max)",
+          "organization": "meta",
+          "license": "Proprietary",
+          "rating": 1320.15,
+          "rank": 5,
+          "vote_count": 9007,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 3.8 Flash (High)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 1318.51,
+          "rank": 6,
+          "vote_count": 16934,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 5 (High)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1317.71,
+          "rank": 7,
+          "vote_count": 19012,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 4.6 (High)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1315.05,
+          "rank": 8,
+          "vote_count": 21887,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 4.7",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1314.49,
+          "rank": 9,
+          "vote_count": 27473,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 4.7 (High)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1313.8,
+          "rank": 10,
+          "vote_count": 22331,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 3.7 Flash (High)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 1312.99,
+          "rank": 11,
+          "vote_count": 6654,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 4.6",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1312.34,
+          "rank": 12,
+          "vote_count": 26322,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Fable 5.2 (Max)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1311.15,
+          "rank": 13,
+          "vote_count": 4977,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Muse Spark 1.3 (Max)",
+          "organization": "meta",
+          "license": "Proprietary",
+          "rating": 1308.82,
+          "rank": 14,
+          "vote_count": 13748,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 3.5 Flash (High)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 1307.43,
+          "rank": 15,
+          "vote_count": 15096,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 3.5 Flash (Medium)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 1306.65,
+          "rank": 16,
+          "vote_count": 15150,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Muse Spark",
+          "organization": "meta",
+          "license": "Proprietary",
+          "rating": 1306.13,
+          "rank": 17,
+          "vote_count": 5793,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Qwen3.8-Max",
+          "organization": "alibaba",
+          "license": "Proprietary",
+          "rating": 1306.12,
+          "rank": 18,
+          "vote_count": 12228,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 3 Pro",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 1305.03,
+          "rank": 19,
+          "vote_count": 13401,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Muse Spark 1.2 (xHigh)",
+          "organization": "meta",
+          "license": "Proprietary",
+          "rating": 1303.35,
+          "rank": 20,
+          "vote_count": 1893,
+          "leaderboard_publish_date": "2026-12-28"
+        }
+      ]
+    },
+    "code": {
+      "ok": false,
+      "status": 404
+    },
+    "agent": {
+      "ok": false,
+      "status": 200,
+      "publish_date": null,
+      "count": 0,
+      "top": []
+    }
+  }
+}
