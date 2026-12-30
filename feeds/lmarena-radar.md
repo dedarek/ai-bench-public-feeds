@@ -1,6 +1,6 @@
 # LMArena Official Text Leaderboard (Overall)
 
-> Source: `lmarena-ai/leaderboard-dataset` (HF datasets-server) | Publish Date: 2026-12-28 | Total Models: 400
+> Source: `lmarena-ai/leaderboard-dataset` (HF datasets-server) | Publish Date: 2026-12-28 | Total Models: 437 (truncated)
 
 | # | Model | Org | License | Elo | Votes |
 |---:|:---|:---|:---|---:|---:|

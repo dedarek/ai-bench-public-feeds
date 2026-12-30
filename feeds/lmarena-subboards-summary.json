@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:34:05.577Z",
+  "updated_at": "2026-12-30T03:41:32.563Z",
   "boards": {
     "vision": {
       "ok": true,
@@ -194,11 +194,192 @@
       "status": 404
     },
     "agent": {
-      "ok": false,
+      "ok": true,
       "status": 200,
-      "publish_date": null,
-      "count": 0,
-      "top": []
+      "publish_date": "2026-12-28",
+      "count": 20,
+      "top": [
+        {
+          "model_name": "Claude Fable 5.2 (Max)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 0.34,
+          "rank": 1,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "GPT-6.3 Astra (Max)",
+          "organization": "openai",
+          "license": "Proprietary",
+          "rating": 0.3,
+          "rank": 2,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 5.5 (Max)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 0.28,
+          "rank": 3,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 5.6 (High)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 0.28,
+          "rank": 4,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Sonnet 5.6 (Max)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 0.25,
+          "rank": 5,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 4 Neon (xHigh)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 0.24,
+          "rank": 6,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 4 Carbon (High)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 0.21,
+          "rank": 7,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "GPT-6.3 Astra (Medium)",
+          "organization": "openai",
+          "license": "Proprietary",
+          "rating": 0.21,
+          "rank": 8,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Sonnet 5.5 (Max)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 0.21,
+          "rank": 9,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini Helium (xHigh)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 0.18,
+          "rank": 10,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Opus 5.5 (High)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 0.18,
+          "rank": 11,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 4 Hydrogen (xHigh)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 0.17,
+          "rank": 12,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "GPT-6 Astra (Max)",
+          "organization": "openai",
+          "license": "Proprietary",
+          "rating": 0.16,
+          "rank": 13,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Claude Fable 5.1 (Max)",
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 0.15,
+          "rank": 14,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "GPT-6.2 Astra (Max)",
+          "organization": "openai",
+          "license": "Proprietary",
+          "rating": 0.15,
+          "rank": 15,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "GPT-6.1 Sol (Max)",
+          "organization": "openai",
+          "license": "Proprietary",
+          "rating": 0.14,
+          "rank": 16,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "GPT-6.1 Terra (Max)",
+          "organization": "openai",
+          "license": "Proprietary",
+          "rating": 0.14,
+          "rank": 17,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Gemini 4 Argon (High)",
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 0.13,
+          "rank": 18,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "Kimi K3.2 Flash (Max)",
+          "organization": "moonshot",
+          "license": "Proprietary",
+          "rating": 0.13,
+          "rank": 19,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        },
+        {
+          "model_name": "MiniMax-M4",
+          "organization": "minimax",
+          "license": "Proprietary",
+          "rating": 0.12,
+          "rank": 20,
+          "vote_count": null,
+          "leaderboard_publish_date": "2026-12-28"
+        }
+      ]
     }
   }
 }

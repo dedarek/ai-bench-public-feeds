@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-30T03:34:05.288Z",
+  "updated_at": "2026-12-30T03:41:32.484Z",
   "publish_date": "2026-12-28",
-  "population_size": 400,
+  "population_size": 437,
+  "truncated": true,
   "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
   "upstream_api": "https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=latest",
   "rows": [
@@ -3603,6 +3604,339 @@
       "rating": 1079.87,
       "rank": 400,
       "vote_count": 6837,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "WizardLM 13B",
+      "organization": "microsoft",
+      "license": "Llama 2 Community",
+      "rating": 1076.56,
+      "rank": 401,
+      "vote_count": 7044,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Phi-3 Mini 4K Instruct",
+      "organization": "microsoft",
+      "license": "MIT",
+      "rating": 1073.33,
+      "rank": 402,
+      "vote_count": 20118,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Zephyr 7B Beta",
+      "organization": "huggingface",
+      "license": "MIT",
+      "rating": 1069.44,
+      "rank": 403,
+      "vote_count": 11118,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "MPT 30B Chat",
+      "organization": "mosaicml",
+      "license": "CC-BY-NC-SA-4.0",
+      "rating": 1068.63,
+      "rank": 404,
+      "vote_count": 2572,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Code Llama 34B Instruct",
+      "organization": "meta",
+      "license": "Llama 2 Community",
+      "rating": 1065.51,
+      "rank": 405,
+      "vote_count": 7366,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Zephyr 7B Alpha",
+      "organization": "huggingface",
+      "license": "MIT",
+      "rating": 1058.39,
+      "rank": 406,
+      "vote_count": 1785,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Vicuna 13B",
+      "organization": "lmsys",
+      "license": "Llama 2 Community",
+      "rating": 1057.68,
+      "rank": 407,
+      "vote_count": 19367,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Code Llama 70B Instruct",
+      "organization": "meta",
+      "license": "Llama 2 Community",
+      "rating": 1057.26,
+      "rank": 408,
+      "vote_count": 1143,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Gemma 7B IT",
+      "organization": "google",
+      "license": "Gemma license",
+      "rating": 1056.18,
+      "rank": 409,
+      "vote_count": 8925,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Llama 3.2 1B Instruct",
+      "organization": "meta",
+      "license": "Llama 3.2",
+      "rating": 1054.66,
+      "rank": 410,
+      "vote_count": 8045,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Falcon 180B Chat",
+      "organization": "tii",
+      "license": "Falcon-180B TII License",
+      "rating": 1054.37,
+      "rank": 411,
+      "vote_count": 1295,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Llama 2 7B Chat",
+      "organization": "meta",
+      "license": "Llama 2 Community",
+      "rating": 1053.42,
+      "rank": 412,
+      "vote_count": 14148,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Guanaco 33B",
+      "organization": "uw",
+      "license": "Non-commercial",
+      "rating": 1053.4,
+      "rank": 413,
+      "vote_count": 2921,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Qwen-14B-Chat",
+      "organization": "alibaba",
+      "license": "Qianwen LICENSE",
+      "rating": 1051.05,
+      "rank": 414,
+      "vote_count": 4964,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Phi-3 Mini 128K Instruct",
+      "organization": "microsoft",
+      "license": "MIT",
+      "rating": 1050.41,
+      "rank": 415,
+      "vote_count": 20685,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "SmolLM2 1.7B Instruct",
+      "organization": "huggingface",
+      "license": "Apache 2.0",
+      "rating": 1042.04,
+      "rank": 416,
+      "vote_count": 2199,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "StripedHyena Nous 7B",
+      "organization": "together-ai",
+      "license": "Apache 2.0",
+      "rating": 1038.46,
+      "rank": 417,
+      "vote_count": 5182,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "OLMo 7B Instruct",
+      "organization": "allenai",
+      "license": "Apache-2.0",
+      "rating": 1031.83,
+      "rank": 418,
+      "vote_count": 6328,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Vicuna 7B",
+      "organization": "lmsys",
+      "license": "Llama 2 Community",
+      "rating": 1030.97,
+      "rank": 419,
+      "vote_count": 6923,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "PaLM 2",
+      "organization": "google",
+      "license": "Proprietary",
+      "rating": 1027.26,
+      "rank": 420,
+      "vote_count": 8554,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Mistral 7B Instruct",
+      "organization": "mistral",
+      "license": "Apache 2.0",
+      "rating": 1023.53,
+      "rank": 421,
+      "vote_count": 8977,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Gemma 1.1 2B IT",
+      "organization": "google",
+      "license": "Gemma license",
+      "rating": 1022.25,
+      "rank": 422,
+      "vote_count": 10854,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Gemma 2B IT",
+      "organization": "google",
+      "license": "Gemma license",
+      "rating": 1002.17,
+      "rank": 423,
+      "vote_count": 4780,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Qwen1.5-4B-Chat",
+      "organization": "alibaba",
+      "license": "Qianwen LICENSE",
+      "rating": 997.26,
+      "rank": 424,
+      "vote_count": 7597,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Koala 13B",
+      "organization": "uc-berkeley",
+      "license": "Non-commercial",
+      "rating": 989.63,
+      "rank": 425,
+      "vote_count": 6965,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "ChatGLM3 6B",
+      "organization": "tsinghua",
+      "license": "Apache-2.0",
+      "rating": 972.06,
+      "rank": 426,
+      "vote_count": 4658,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "GPT4All 13B Snoozy",
+      "organization": "nomic-ai",
+      "license": "Non-commercial",
+      "rating": 956.2,
+      "rank": 427,
+      "vote_count": 1743,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "MPT 7B Chat",
+      "organization": "mosaicml",
+      "license": "CC-BY-NC-SA-4.0",
+      "rating": 955.24,
+      "rank": 428,
+      "vote_count": 3924,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "RWKV-4 Raven 14B",
+      "organization": "rwkv",
+      "license": "Apache 2.0",
+      "rating": 948.41,
+      "rank": 429,
+      "vote_count": 4845,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "ChatGLM2 6B",
+      "organization": "tsinghua",
+      "license": "Apache-2.0",
+      "rating": 938.65,
+      "rank": 430,
+      "vote_count": 2658,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Alpaca 13B",
+      "organization": "stanford",
+      "license": "Non-commercial",
+      "rating": 932.83,
+      "rank": 431,
+      "vote_count": 5745,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "ChatGLM 6B",
+      "organization": "tsinghua",
+      "license": "Non-commercial",
+      "rating": 918.48,
+      "rank": 432,
+      "vote_count": 4914,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "OpenAssistant Pythia 12B",
+      "organization": "openassistant",
+      "license": "Apache 2.0",
+      "rating": 916.09,
+      "rank": 433,
+      "vote_count": 6310,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "FastChat-T5 3B",
+      "organization": "lmsys",
+      "license": "Apache 2.0",
+      "rating": 894.42,
+      "rank": 434,
+      "vote_count": 4203,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "StableLM Tuned Alpha 7B",
+      "organization": "stability-ai",
+      "license": "CC-BY-NC-SA-4.0",
+      "rating": 866.59,
+      "rank": 435,
+      "vote_count": 3287,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "Dolly 2.0 12B",
+      "organization": "databricks",
+      "license": "MIT",
+      "rating": 851.15,
+      "rank": 436,
+      "vote_count": 3412,
+      "leaderboard_publish_date": "2026-12-28"
+    },
+    {
+      "model_name": "LLaMA 13B",
+      "organization": "meta",
+      "license": "Non-commercial",
+      "rating": 833.53,
+      "rank": 437,
+      "vote_count": 2391,
       "leaderboard_publish_date": "2026-12-28"
     }
   ]

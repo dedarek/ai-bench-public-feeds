@@ -1,5 +1,5 @@
 {
-  "last_sync_at": "2026-12-30T03:34:02.335Z",
+  "last_sync_at": "2026-12-30T03:41:24.243Z",
   "feeds": {
     "deepmind_rss": {
       "ok": true,
@@ -10,25 +10,22 @@
     "lmarena_text": {
       "ok": true,
       "status": 200,
-      "count": 400,
+      "count": 437,
+      "truncated": true,
       "publish_date": "2026-12-28"
     },
     "lmarena_subboards": {
       "ok": true,
+      "partial": false,
       "boards": {
         "vision": {
           "ok": true,
           "count": 20,
           "status": 200
         },
-        "code": {
-          "ok": false,
-          "count": 0,
-          "status": 404
-        },
         "agent": {
-          "ok": false,
-          "count": 0,
+          "ok": true,
+          "count": 20,
           "status": 200
         }
       }
